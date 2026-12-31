@@ -1,0 +1,2 @@
+# The plugin saves the game state here automatically.
+game-started: false

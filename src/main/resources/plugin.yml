@@ -1,0 +1,14 @@
+name: SongsOfWar
+version: 1.0.0
+main: com.vermix.songsofwar.SongsOfWarPlugin
+api-version: '1.21.11'
+author: Vermix
+description: Songs, weapons, and Ardoni-style abilities inspired by Songs of War.
+commands:
+  songs:
+    description: Main Songs of War command
+    usage: /songs <start|stop|give|givelegendary|list|reload>
+permissions:
+  songsofwar.admin:
+    description: Allows starting the game and granting Songs.
+    default: op
